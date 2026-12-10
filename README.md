@@ -68,8 +68,8 @@ Projeyi yerel bilgisayarınızda çalıştırmak için **Node.js** ve **npm** ku
 
 1. Depoyu bilgisayarınıza klonlayın:
    ```bash
-   git clone <GITHUB_REPO_URL>
-   cd <PROJE_KLASORU>
+   git clone https://github.com/dilaydeveci00/Kitaplik_Yonetim_Sistemi.git
+   cd Kitaplik_Yonetim_Sistemi
    ```
 
 2. Gerekli bağımlılıkları yükleyin:

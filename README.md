@@ -2,6 +2,11 @@
 
 Kullanıcıların kişisel kitaplıklarını dijital ortamda kolayca yönetebilmelerini sağlayan, **React**, **Vite** ve **Tailwind CSS** ile geliştirilmiş modern ve responsive bir frontend web uygulamasıdır. Tüm kitap kayıtları tarayıcının **LocalStorage** belleğinde kalıcı olarak saklanır.
 
+## Canlı Demo
+
+- **Netlify Yayını:** https://kitaplik-yonetim-sistemi.netlify.app/
+- **GitHub Deposu:** https://github.com/dilaydeveci00/Kitaplik_Yonetim_Sistemi
+
 ---
 
 ## Projenin Amacı

@@ -76,10 +76,9 @@ function BookFormModal({
   }
 
   const girdiSinifiniAl = (alanAdi) =>
-    `w-full px-3.5 py-2.5 rounded-xl bg-[#FAF7F2] border text-sm text-[#352C24] placeholder:text-[#A59788] focus:bg-[#FFFDF9] focus:outline-none focus:ring-2 transition-colors ${
-      hatalar[alanAdi]
-        ? 'border-[#C85A4B] focus:border-[#B34A3C] focus:ring-[#B34A3C]/20'
-        : 'border-[#DFD3C0] focus:border-[#7C5E42] focus:ring-[#7C5E42]/20'
+    `w-full px-3.5 py-2.5 rounded-xl bg-[#FAF7F2] border text-sm text-[#352C24] placeholder:text-[#A59788] focus:bg-[#FFFDF9] focus:outline-none focus:ring-2 transition-colors ${hatalar[alanAdi]
+      ? 'border-[#C85A4B] focus:border-[#B34A3C] focus:ring-[#B34A3C]/20'
+      : 'border-[#DFD3C0] focus:border-[#7C5E42] focus:ring-[#7C5E42]/20'
     }`
 
   return (
@@ -217,11 +216,10 @@ function BookFormModal({
                     key={durumSecenegi}
                     type="button"
                     onClick={() => durumSecildiginde(durumSecenegi)}
-                    className={`px-3 py-2 rounded-xl text-xs sm:text-sm font-medium border transition-colors ${
-                      seciliMi
+                    className={`px-3 py-2 rounded-xl text-xs sm:text-sm font-medium border transition-colors ${seciliMi
                         ? 'bg-[#7C5E42] text-[#FFFDF9] border-[#7C5E42]'
                         : 'bg-[#FAF7F2] text-[#5C4E41] border-[#DFD3C0] hover:bg-[#EFE7DA]'
-                    }`}
+                      }`}
                   >
                     {durumSecenegi}
                   </button>

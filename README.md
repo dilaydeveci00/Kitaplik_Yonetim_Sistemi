@@ -10,6 +10,19 @@ Bu uygulama, herhangi bir harici veritabanı veya arka uç (backend) sunucusuna 
 
 ---
 
+## Ekran Görüntüleri
+
+### Ana Ekran (Masaüstü)
+![Ana Ekran](./screenshots/ana-ekran.png)
+
+### Yeni Kitap Ekleme Formu
+![Yeni Kitap Ekleme Formu](./screenshots/kitap-ekle-formu.png)
+
+### Mobil Görünüm
+<img src="./screenshots/mobil-gorunum.png" alt="Mobil Görünüm" width="320" />
+
+---
+
 ## Temel Özellikler
 
 - **Kitap Ekleme (CREATE):** Kitap adı, yazar, kategori, yayın yılı, okuma durumu ve açıklama alanlarıyla yeni kitap ekleme; zorunlu alan ve geçerli yıl doğrulaması.
@@ -38,6 +51,10 @@ Bu uygulama, herhangi bir harici veritabanı veya arka uç (backend) sunucusuna 
 ## Proje Dosya Yapısı
 
 ```text
+screenshots/
+├── ana-ekran.png               # Masaüstü ana ekran görüntüsü
+├── kitap-ekle-formu.png        # Kitap ekleme / düzenleme penceresi
+└── mobil-gorunum.png           # Mobil responsive görünüm
 src/
 ├── Components/
 │   ├── Header.jsx              # Üst başlık ve yeni kitap ekleme aksiyonu
